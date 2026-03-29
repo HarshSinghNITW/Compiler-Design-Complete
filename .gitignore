@@ -1,0 +1,24 @@
+# Compiled binaries
+compiler.exe
+compiler
+*.o
+*.obj
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Trained model output (large files)
+model_compiler_explain/
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
